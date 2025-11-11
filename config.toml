@@ -1,0 +1,36 @@
+# Document Processing Toolbox Configuration
+
+# OCR Configuration
+[ocr]
+language = "eng"
+tesseract_path = ""  # Set if Tesseract is not in PATH
+
+# PDF Processing Configuration
+[pdf]
+dpi = 300
+output_folder = "./temp"
+
+# Image Processing Configuration
+[image]
+denoise_strength = 10
+contrast_factor = 1.5
+sharpen_factor = 1.2
+
+# Text Processing Configuration
+[text]
+spacy_model = "en_core_web_sm"
+
+# Classification Configuration
+[classification]
+model_type = "naive_bayes"  # Options: naive_bayes, random_forest, logistic_regression
+max_features = 5000
+ngram_range = [1, 2]
+
+# Data Extraction Configuration
+[extraction]
+spacy_model = "en_core_web_sm"
+
+# Logging Configuration
+[logging]
+level = "INFO"  # Options: DEBUG, INFO, WARNING, ERROR
+format = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
